@@ -1,0 +1,28 @@
+<svg width="268" height="202" viewBox="0 0 268 202" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_2002_12" fill="url(#paint0_linear_2002_12)" style="mix-blend-mode:lighten"/>
+<use xlink:href="#stroke0_2002_12" fill="url(#paint1_linear_2002_12)" fill-opacity="0.2"/>
+<use xlink:href="#stroke1_2002_12" fill="url(#paint2_linear_2002_12)" style="mix-blend-mode:lighten"/>
+<use xlink:href="#stroke1_2002_12" fill="url(#paint3_linear_2002_12)" fill-opacity="0.2"/>
+<defs>
+<linearGradient id="paint0_linear_2002_12" x1="69.2483" y1="202" x2="297.787" y2="1.14714" gradientUnits="userSpaceOnUse">
+<stop offset="0.0570956" stop-color="#E5E7EB"/>
+<stop offset="0.593603" stop-color="#AEB4BD"/>
+<stop offset="0.945687" stop-color="#20242B"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2002_12" x1="162.779" y1="19.8393" x2="10.4691" y2="141.175" gradientUnits="userSpaceOnUse">
+<stop offset="0.135565" stop-color="#E5E7EB"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint2_linear_2002_12" x1="69.2483" y1="202" x2="297.787" y2="1.14714" gradientUnits="userSpaceOnUse">
+<stop offset="0.0570956" stop-color="#E5E7EB"/>
+<stop offset="0.593603" stop-color="#AEB4BD"/>
+<stop offset="0.945687" stop-color="#20242B"/>
+</linearGradient>
+<linearGradient id="paint3_linear_2002_12" x1="162.779" y1="19.8393" x2="10.4691" y2="141.175" gradientUnits="userSpaceOnUse">
+<stop offset="0.135565" stop-color="#E5E7EB"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<path id="stroke0_2002_12" d="M15.8447 153.088C15.8447 153.088 34.0967 110.122 57.7648 109.258C82.3058 108.362 81.4023 141.145 102.861 153.088C142.957 175.405 220.364 153.088 220.364 153.088L268 202L78.7248 200.094L15.8447 153.088Z"/>
+<path id="stroke1_2002_12" d="M3.14171 77.4969C-3.92714 101.534 3.14171 141.654 3.14171 141.654C3.14171 141.654 51.3187 66.1636 100.955 47.6415C144.645 31.3384 220.364 47.6415 220.364 47.6415L268 0H81.9005C81.9005 0 15.3165 36.0977 3.14171 77.4969Z"/>
+</defs>
+</svg>
