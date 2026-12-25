@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import {
   ArrowUpRight,
   MessageSquare,
+  Mail,
   CheckCircle2,
   AlertCircle,
   LoaderCircle,
@@ -117,6 +118,28 @@ function Contact() {
                 </p>
               </div>
             </div>
+            {/* Official business email */}
+              <div className="mt-5 flex items-start gap-3 sm:gap-4">
+                  <div
+                    aria-hidden="true"
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-platinum/20 bg-white/5 text-platinum sm:h-12 sm:w-12"
+                  >
+                    <Mail size={22} strokeWidth={1.6} />
+                  </div>
+
+                  <div className="min-w-0">
+                    <h3 className="font-heading text-base font-semibold text-white sm:text-lg">
+                      Email Us
+                    </h3>
+
+                    <a
+                      href="mailto:hello@cranksweb.com"
+                      className="mt-2 inline-block break-all font-body text-sm text-platinum transition-colors hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-platinum"
+                    >
+                      hello@cranksweb.com
+                    </a>
+                  </div>
+              </div>
           </div>
 
           {/* Right: Enquiry form */}

@@ -1,6 +1,5 @@
-
 import React from "react";
-import { ArrowUp } from "lucide-react";
+import { ArrowUp, Mail } from "lucide-react";
 import Container from "./Container";
 
 function Footer() {
@@ -25,7 +24,7 @@ function Footer() {
                   src="/brand/logo-light.svg"
                   alt=""
                   aria-hidden="true"
-                  className="hidden h-5 w-auto sm:block lg:h-6"
+                  className="hidden h-5 w-auto sm:block lg:h-8"
                 />
 
                 <img
@@ -45,6 +44,20 @@ function Footer() {
               <p className="mt-2 font-body text-xs text-steel-grey sm:text-sm">
                 Websites & SaaS Products
               </p>
+
+              {/* Official business email */}
+              <a
+                href="mailto:hello@cranksweb.com"
+                className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-sm font-body text-sm text-steel-grey transition-colors duration-300 hover:text-platinum focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-platinum"
+              >
+                <Mail
+                  size={16}
+                  strokeWidth={1.7}
+                  aria-hidden="true"
+                />
+
+                hello@cranksweb.com
+              </a>
 
             </div>
           </div>
