@@ -90,9 +90,9 @@ function Contact() {
             </h2>
 
             <p className="mt-5 max-w-lg font-body text-sm leading-7 text-platinum sm:mt-7 sm:text-lg sm:leading-8">
-              Whether you're planning a professional website
-              or exploring a SaaS product, let's start
-              with a conversation about your goals.
+              Whether you're looking for website development
+              or SaaS product development, let's start with
+              a conversation about your business goals.
             </p>
 
             {/* Conversation information */}
@@ -113,8 +113,9 @@ function Contact() {
                 </h3>
 
                 <p className="mt-2 max-w-sm font-body text-sm leading-6 text-platinum">
-                  Share your requirements, ideas, or challenges.
-                  We'll explore the possibilities together.
+                  Share your project requirements, ideas, or
+                  business challenges. We'll explore the right
+                  digital solution together.
                 </p>
               </div>
             </div>
@@ -152,7 +153,8 @@ function Contact() {
             </h3>
 
             <p className="mt-2 font-body text-sm leading-6 text-platinum">
-              Tell us a little about what you have in mind.
+              Tell us about your website or SaaS product
+              requirements to get started.
             </p>
 
             <form
@@ -231,11 +233,11 @@ function Contact() {
                   </option>
 
                   <option value="Website">
-                    Website
+                    Website Development
                   </option>
 
                   <option value="SaaS Product">
-                    SaaS Product
+                    SaaS Product Development
                   </option>
 
                   <option value="Not Sure Yet">
@@ -257,7 +259,7 @@ function Contact() {
                   id="project-details"
                   name="details"
                   rows={5}
-                  placeholder="Tell us about your project..."
+                  placeholder="ell us about your project goals and requirements..."
                   required
                   className={`${inputClass} resize-y`}
                 />
@@ -307,8 +309,8 @@ function Contact() {
                     />
 
                     <p>
-                      Thank you for reaching out! Your enquiry
-                      has been sent successfully.
+                      Thank you for contacting Cranks!
+                      Your project enquiry has been sent successfully.
                     </p>
                   </div>
                 )}
@@ -325,7 +327,8 @@ function Contact() {
                     />
 
                     <p>
-                      Something went wrong. Please try again.
+                     Unable to send your enquiry. Please try again
+                     or email us at hello@cranksweb.com.
                     </p>
                   </div>
                 )}

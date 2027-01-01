@@ -33,9 +33,9 @@ function Work() {
           </h2>
 
           <p className="mt-4 max-w-xl font-body text-sm leading-7 text-platinum/80 sm:mt-6 sm:text-base sm:leading-8 lg:text-lg">
-            We believe in letting our work speak for itself.
-            Here's a look at our first project and what
-            we're exploring next.
+           We believe in letting our work speak for itself.
+           Explore our first outsourced web application project
+           and the SaaS product concept we're currently exploring.
           </p>
 
         </div>
@@ -86,11 +86,11 @@ function Work() {
               </h3>
 
               <p className="mt-4 max-w-2xl font-body text-sm leading-7 text-platinum/80 sm:mt-6 sm:text-base sm:leading-8">
-                An expense management web application developed
-                through an outsourced project engagement.
-                EXIN provides users with a straightforward way
-                to manage income, expenses and transactions
-                through a practical digital experience.
+                EXIN is an expense management web application developed
+                as our first outsourced project. It gives users a
+                straightforward way to track income, manage expenses
+                and review transactions through a practical,
+                user-friendly interface.
               </p>
 
               {/* Technology stack */}
@@ -170,11 +170,10 @@ function Work() {
               </h3>
 
               <p className="mt-4 max-w-2xl font-body text-sm leading-7 text-platinum/80 sm:mt-6 sm:text-base sm:leading-8">
-                A salon-focused SaaS concept being explored
-                to simplify everyday business operations.
-                The vision is to bring appointments, billing
-                and essential management activities into
-                one practical platform.
+                A salon management SaaS concept currently in exploration.
+                The vision is to bring appointment bookings, billing
+                and essential daily operations into one practical
+                platform for salon owners.
               </p>
 
               {/* Project categories */}

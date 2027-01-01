@@ -49,7 +49,6 @@ function About() {
 
             {/* Founder story */}
             <div className="mt-6 space-y-4 font-body text-sm leading-7 text-steel-grey sm:mt-9 sm:space-y-5 sm:text-base sm:leading-8">
-
               <p>
                 CRANKS comes from a simple belief: technology
                 should do more than look impressive. It should
@@ -57,18 +56,18 @@ function About() {
               </p>
 
               <p>
-                My journey into building digital products has
-                been driven by curiosity, continuous learning,
-                and the desire to turn ideas into working
-                solutions. Each experience has strengthened
-                my understanding of how thoughtful technology
-                can address real needs.
+                My journey into website development and digital
+                product building has been driven by curiosity,
+                continuous learning and the desire to turn ideas
+                into working solutions. Each experience has
+                strengthened my understanding of how thoughtful
+                technology can address real business needs.
               </p>
 
               <p>
                 CRANKS is the direction I want to take that
-                mindset — building with clarity, responsibility,
-                and a long-term vision.
+                mindset — building websites and SaaS products
+                with clarity, responsibility and a long-term vision.
               </p>
 
             </div>
@@ -116,7 +115,7 @@ function About() {
               <p className="mt-3 font-body text-sm leading-6 text-steel-grey sm:mt-4 sm:leading-7">
                 Build technology with purpose — where every
                 idea begins with a real need and every solution
-                is designed to be useful.
+                is designed to be useful, reliable and adaptable.
               </p>
 
             </article>
@@ -146,14 +145,14 @@ function About() {
                 id="direction-heading"
                 className="font-heading text-xl font-bold leading-snug text-graphite-black sm:text-2xl"
               >
-                Focused on Websites & SaaS Products.
+                Focused on Website & SaaS Product Development.
               </h3>
 
               <p className="mt-3 font-body text-sm leading-6 text-steel-grey sm:mt-4 sm:leading-7">
-                Developing thoughtful digital experiences
-                for businesses — from professional websites
-                to practical SaaS products built around
-                real-world requirements.
+                 Our direction is focused on professional website
+                 development and custom SaaS products for startups
+                 and growing businesses, built around real-world
+                 requirements.
               </p>
 
             </article>

@@ -7,10 +7,10 @@ function Services() {
       number: "01",
       title: "Website Development",
       description:
-        "Professional, responsive websites designed to communicate your brand, build trust and give your business a strong digital presence.",
+        "Custom website development for startups and growing businesses. We build professional, responsive websites that communicate your brand, build trust and strengthen your digital presence.",
       features: [
         "Business & Corporate Websites",
-        "Responsive Web Experiences",
+        "Custom Website Development",
         "Landing Pages & Web Interfaces",
       ],
       icon: Monitor,
@@ -19,11 +19,11 @@ function Services() {
       number: "02",
       title: "SaaS Product Development",
       description:
-        "Purpose-driven web applications designed to solve specific problems, streamline workflows and support business growth.",
+        "Custom SaaS product development for startups and growing businesses. We build purpose-driven web applications that solve real problems, streamline workflows and support business growth.",
       features: [
-        "Custom Web Applications",
+        "Custom SaaS Development",
         "Business Workflow Solutions",
-        "Scalable Product Foundations",
+        "Scalable SaaS Product Foundations",
       ],
       icon: Layers3,
     },
@@ -57,9 +57,9 @@ function Services() {
           </h2>
 
           <p className="mt-4 max-w-xl font-body text-[15px] leading-7 text-platinum/80 sm:mt-6 sm:text-base sm:leading-8 lg:text-lg">
-            From establishing your digital presence to developing
-            SaaS products that simplify everyday work, we turn
-            practical ideas into useful digital experiences.
+            We specialise in website development and SaaS product
+            development, helping startups and growing businesses
+            turn practical ideas into purposeful digital solutions.
           </p>
         </div>
 

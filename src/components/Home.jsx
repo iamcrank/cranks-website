@@ -60,8 +60,9 @@ function Home() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-xl font-body text-sm leading-7 text-platinum sm:mt-7 sm:text-base sm:leading-8 lg:mx-0 lg:text-lg">
-              We design and develop websites and SaaS products
-              with a simple belief: good technology should
+              We are a web development company building professional
+              websites and SaaS products for startups and growing
+              businesses. We believe good technology should
               serve a real purpose.
             </p>
 

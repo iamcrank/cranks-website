@@ -70,10 +70,10 @@ function WhyCranks() {
 
           <div className="flex items-end">
             <p className="max-w-xl font-body text-sm leading-7 text-platinum/80 sm:text-base sm:leading-8 lg:text-lg">
-              We believe good digital work comes from
-              understanding the purpose, making thoughtful
-              decisions and staying committed to building
-              things that work.
+              At CRANKS, we approach website development and SaaS
+              product development with a clear purpose: understanding
+              your business, making thoughtful decisions and building
+              solutions around real needs.
             </p>
           </div>
         </div>
@@ -126,7 +126,8 @@ function WhyCranks() {
         <div className="mt-10 border-t border-white/10 pt-6 sm:mt-16 sm:pt-8">
           <p className="max-w-2xl font-heading text-base font-medium leading-7 text-platinum sm:text-xl sm:leading-8">
             No unnecessary complexity. No empty promises.
-            Just thoughtful work built around real needs.
+            Just thoughtful development, honest collaboration
+            and reliable solutions built around real needs.
           </p>
         </div>
       </Container>

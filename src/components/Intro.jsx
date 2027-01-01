@@ -36,10 +36,11 @@ function Intro() {
           <div className="flex min-w-0 flex-col justify-end lg:pb-2">
             <p className="max-w-xl font-body text-[15px] leading-7 text-steel-grey sm:text-base sm:leading-8 lg:text-lg">
               At CRANKS, we believe meaningful digital experiences
-              begin with understanding real needs. We bring ideas
-              to life through thoughtful website development and
-              practical SaaS products — combining design,
-              technology and purpose to create something that works.
+              begin with understanding real needs. Through custom
+              website development and SaaS product development,
+              we bring ideas to life for startups and growing
+              businesses — combining design, technology and purpose
+              to create solutions that work.
             </p>
 
             <div className="mt-6 flex items-center gap-3 sm:mt-9 sm:gap-4">

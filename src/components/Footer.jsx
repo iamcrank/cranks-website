@@ -42,7 +42,7 @@ function Footer() {
 
               {/* Brand positioning */}
               <p className="mt-2 font-body text-xs text-steel-grey sm:text-sm">
-                Websites & SaaS Products
+                Website & SaaS Product Development
               </p>
 
               {/* Official business email */}

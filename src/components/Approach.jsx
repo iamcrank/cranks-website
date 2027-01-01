@@ -3,32 +3,32 @@ import Container from "./Container";
 import { ArrowUpRight } from "lucide-react";
 
 function Approach() {
-  const steps = [
-    {
-      number: "01",
-      title: "Discover",
-      description:
-        "Understand your idea, business goals, users and the problem that needs solving.",
-    },
-    {
-      number: "02",
-      title: "Define",
-      description:
-        "Establish the project scope, priorities, structure and the right technical direction.",
-    },
-    {
-      number: "03",
-      title: "Build",
-      description:
-        "Turn the plan into a functional digital experience through thoughtful design and development.",
-    },
-    {
-      number: "04",
-      title: "Refine",
-      description:
-        "Test, improve and prepare the solution for a reliable launch.",
-    },
-  ];
+ const steps = [
+  {
+    number: "01",
+    title: "Discover",
+    description:
+      "Understand your business goals, target users and the real problem your website or SaaS product needs to solve.",
+  },
+  {
+    number: "02",
+    title: "Define",
+    description:
+      "Establish the project scope, priorities, structure and the right technical direction for your business.",
+  },
+  {
+    number: "03",
+    title: "Build",
+    description:
+      "Bring your website or SaaS product to life through thoughtful design and development.",
+  },
+  {
+    number: "04",
+    title: "Refine",
+    description:
+      "Test functionality, improve the experience and prepare the finished product for a reliable launch.",
+  },
+];
 
   return (
     <section
@@ -61,10 +61,10 @@ function Approach() {
 
           <div className="flex items-end">
             <p className="max-w-xl font-body text-sm leading-7 text-steel-grey sm:text-base sm:leading-8 lg:text-lg">
-              Good digital products aren't built by jumping
-              straight into code. They're built by understanding
-              the problem, making thoughtful decisions and
-              improving every detail along the way.
+              Great websites and SaaS products aren't built by jumping
+              straight into code. They begin with understanding the
+              problem, making thoughtful decisions and refining every
+              detail along the way.
             </p>
           </div>
         </div>
@@ -103,7 +103,8 @@ function Approach() {
         {/* Closing statement */}
         <div className="mt-8 flex flex-col gap-5 sm:mt-12 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-lg font-heading text-base font-medium leading-7 text-graphite-black sm:text-lg sm:leading-8">
-            Thoughtful decisions at every stage lead to better digital outcomes.
+            From the first conversation to the final launch,
+            every decision is made with purpose.
           </p>
 
           <a
